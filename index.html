@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>European Business Visitor Regimes Comparison</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>European Business Visitor Regimes Comparison</h1>
+            <p class="subtitle">Compare short-term business visitor policies across European countries</p>
+        </header>
+
+        <!-- Country Selection Panel -->
+        <section class="selection-panel">
+            <div class="selection-header">
+                <h2>Select Countries to Compare</h2>
+                <div class="selection-controls">
+                    <button id="selectAllBtn" class="btn btn-secondary btn-small">Select All</button>
+                    <button id="clearAllBtn" class="btn btn-secondary btn-small">Clear All</button>
+                </div>
+            </div>
+            
+            <div id="countryCheckboxes" class="country-checkboxes">
+                <!-- Populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Comparison Table -->
+        <section class="comparison-section">
+            <div id="comparisonTable" class="comparison-table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr id="tableHeader">
+                            <!-- Populated by JavaScript -->
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <!-- Populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+            <div id="noSelection" class="no-selection-message">
+                <p>Select countries above to begin comparing business visitor regimes</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
